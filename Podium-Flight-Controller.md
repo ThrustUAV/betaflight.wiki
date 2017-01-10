@@ -6,7 +6,7 @@ An incredible, beautifully designed racing flight controller.
 
 ## Description
 
-This flight controller was designed for performance and features an integrated power distribution board (PDB). Simply connect power to the board and fly!
+This flight controller was designed for performance and features an integrated 12V/5V regulated power distribution board (PDB). Simply connect power to the board and fly!
 
 ## MCU, Sensors and Features
 ### Hardware
