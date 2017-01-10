@@ -16,11 +16,11 @@ This flight controller was designed for performance and features an integrated 1
 * IMU Interrupt: Yes
 * BARO: No
 * VCP: Yes
-* Hardware UARTS: 3 (4 on full size with Quad motor remapping)
+* Hardware UARTS: 3
 * OSD: No
 * Blackbox: Optional
 * PPM/UART Shared: UART6
-* Battery Voltage Sensor: Yes, Onboard Voltage sensor
+* Battery Voltage Sensor: Yes, Onboard Voltage sensor.
 * Integrated Voltage Regulator: Yes
 * Brushed Motor Mosfets: No
 * Buttons: 1 - DFU
@@ -29,7 +29,7 @@ This flight controller was designed for performance and features an integrated 1
 * Micro USB for STMicro VCP
 * Serial or PPM input
 * Supports up to 4 ESCs
-* Tactile button for booting to STM boot loader
+* Tactile button for booting to STM bootloader
 * Built in SmartPort inverter(UART3)
 * Built in SBUS inverter (UART6)
 * Supports BLHeli Passthrough
@@ -38,7 +38,7 @@ This flight controller was designed for performance and features an integrated 1
 
 ## Manufacturers and Distributors
 
-This board is currently in development and can be preordered at [Thrust-UAV](Thrust-uav.com).
+This board is currently in development and can be preordered at [Thrust-UAV](https://Thrust-uav.com).
 
 ## Hardware
 
