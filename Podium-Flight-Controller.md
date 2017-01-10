@@ -1,6 +1,6 @@
 # Podium
 
-
+![](https://github.com/ThrustUAV/betaflight/blob/master/images/Podium%20Whited%20Top_25%25.png)
 
 An incredible, beautifully designed racing flight controller. 
 
@@ -43,6 +43,12 @@ This board is currently in development and can be preordered at [Thrust-UAV](Thr
 ## Hardware
 
 This hardware is currently closed source, previous iterations may become open source.
+
+## Images
+
+![Podium Top](https://github.com/ThrustUAV/betaflight/blob/master/images/Podium%20Whited%20Top.png)
+
+![Podium Bottom](https://github.com/ThrustUAV/betaflight/blob/master/images/Podium%20Whited%20Bottom.png)
 
 
 
